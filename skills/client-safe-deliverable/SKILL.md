@@ -11,6 +11,8 @@ The stakes are asymmetric: a client-safe file that's missing a tier is a quick f
 
 ## The redline — strip every internal element
 
+The pricing principles (`10-brain/11-pricing-principles.md`) are internal only. Use them to judge the deliverable, but never copy their text, the client names or the numbers in them into it.
+
 - Cost / COGS, in any cell, label, or note
 - Margin and margin % (gross, contribution, blended — all of it)
 - The floor, and any "never below $X" / cost-basis language

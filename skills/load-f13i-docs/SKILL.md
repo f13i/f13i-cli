@@ -17,6 +17,14 @@ The f13i second brain lives in Farhan's **Obsidian vault** (migrated off Google 
 | workflows.md | `10-brain/04-workflows.md` |
 | accomplishments.md | `10-brain/01-accomplishments.md` |
 
+## Conditional: Pricing principles
+
+Load for any pricing, packaging, deal desk, discount, renewal or price-change task, before advising a client, and when pricing f13i's own work. It is the source of truth for pricing judgment and is internal only.
+
+| File | Vault path |
+|------|-----------|
+| pricing-principles.md | `10-brain/11-pricing-principles.md` |
+
 ## Conditional: Voice Docs
 
 Only load these when the task involves writing, editing, content creation, LinkedIn posts, cold emails, or anything requiring Farhan's voice:
