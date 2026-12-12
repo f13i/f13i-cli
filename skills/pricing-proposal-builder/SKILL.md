@@ -13,6 +13,7 @@ The point is not to spit out numbers. Farhan's whole differentiation, in his own
 
 A grounded proposal beats a generic one every time. Pull what exists before drafting:
 
+0. **Farhan's pricing principles (read first, every time).** `10-brain/11-pricing-principles.md` is the source of truth for pricing judgment. Every number and structure in the proposal has to hold up against it. Where this skill or the lessons log disagree with it, the principles win. It is internal only: never copy its text, client names or numbers into the proposal.
 1. **The deal file.** Client deals live in his Obsidian vault under `30-deals/<client>/` (e.g. `30-deals/vectra/index.md`). Read the index for meeting context, prior pricing decisions, current status, and stakeholder map. Use the `obsidian` tools.
 2. **The discovery call.** The relevant Granola transcript holds the real constraints — current ARR, ACV, customer count, who the decision maker is, what "fire" the client flagged. Pull it via the Granola tools if not already summarized in the deal file.
 3. **The lessons log.** `20-agents/07-lessons.md` has a `proposals` section of hard-won rules. Read it — it grows over time and may contain client-specific or newly-learned rules beyond the ones below.

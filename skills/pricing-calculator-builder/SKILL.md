@@ -11,10 +11,11 @@ The reason a calculator is its own deliverable: a memo asserts a price; a calcul
 
 ## Before you build: load the context
 
+0. **Farhan's pricing principles (read first, every time).** `10-brain/11-pricing-principles.md` is the source of truth for pricing judgment. The modeling laws below serve it; where one disagrees (for example how the floor behaves), the principles win. Internal only: nothing from it goes into a client-facing sheet.
 1. **The deal file** — `30-deals/<client>/index.md` (obsidian tools). Prior pricing decisions, current cost basis, what the client actually sells, who decides.
 2. **Any prior model** — if you're iterating, read the existing sheet's structure before changing it, so you don't strand cell references (see the modeling laws).
 3. **The lessons log** — `20-agents/07-lessons.md`, section `client-intel / pricing-models`. These are hard-won corrections from past model builds; read them as pre-flight checks.
-4. **Pricing philosophy** — `10-brain/02-business.md` if the client's cost structure or f13i's margin stance isn't already in the deal file.
+4. **Pricing philosophy** — `10-brain/11-pricing-principles.md` first; `10-brain/02-business.md` if the client's cost structure or f13i's margin stance isn't already in the deal file.
 
 ## The modeling laws (non-negotiable — every one came from a real correction)
 
